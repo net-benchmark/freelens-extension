@@ -1,0 +1,18 @@
+.panel {
+  :global(.Checkbox),
+  :global(.Button) {
+    margin-top: 8px;
+  }
+}
+
+.note {
+  margin: 8px 0;
+  font-size: var(--font-size-small);
+  color: var(--textColorSecondary);
+}
+
+.error {
+  margin: 8px 0;
+  color: var(--colorError);
+  overflow-wrap: anywhere;
+}
