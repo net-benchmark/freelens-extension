@@ -1,0 +1,32 @@
+// The parent is a block of the height of the window, and the virtualised table
+// draws only as many rows as its own height shows.
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.toolbar {
+  padding: 16px 16px 0;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.note {
+  margin: 8px 0;
+  font-size: var(--font-size-small);
+  color: var(--textColorSecondary);
+}
+
+.list {
+  flex: 1;
+  min-height: 0;
+
+  :global(.TableCell).small {
+    flex-grow: 0.4;
+  }
+}

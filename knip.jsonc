@@ -39,8 +39,9 @@
   // libraries, such as a binary a bundled library spawns.
   "ignore": ["dist/**"],
 
-  // yq, which the release workflow calls, comes from mise (see mise.toml).
-  "ignoreBinaries": ["yq"],
+  // yq, which the release workflow calls, comes from mise (see mise.toml), and
+  // openssl, which a test calls, from the system.
+  "ignoreBinaries": ["openssl", "yq"],
 
   "ignoreDependencies": [
     // host-provided modules. The bundle maps them onto
@@ -50,6 +51,8 @@
     // --production --strict pass reports as unlisted
     "@freelensapp/extensions",
     "@types/react",
+    // provided by the host in main, a devDependency for its types
+    "electron",
     "mobx",
     "mobx-react",
     "react"
