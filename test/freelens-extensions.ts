@@ -17,6 +17,7 @@ export const Renderer = {
   Component: {
     Button: ({ label, disabled, onClick }: ButtonProps) => createElement("button", { disabled, onClick }, label),
     Checkbox: ({ label }: { label: string }) => createElement("label", null, label),
+    CopyToClipboardIcon: () => null,
     DrawerItem: ({ name, children }: { name: string; children: ReactNode }) =>
       createElement("div", null, name, " ", children),
     DrawerTitle: ({ children }: { children: ReactNode }) => createElement("h2", null, children),
@@ -24,6 +25,7 @@ export const Renderer = {
   },
   K8sApi: {
     computeRouteDeclarations: ({ routes }: { routes: unknown[] }) => routes,
+    secretsApi: { get: async () => null },
   },
 };
 
